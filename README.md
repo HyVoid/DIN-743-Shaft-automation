@@ -24,7 +24,7 @@ You do **not** have to pay to make a complete, accurate engineering and commerci
 - **Optional Pro Edition (`$29` — Extra Speed & Presentation Convenience):** Built on the exact same calculation engine for users who want to save even more time on busy deadlines. Adds a **5-Alloy Side-by-Side Cost Optimizer (auto-solving Minimum Safe Diameter)** and a **One-Click Executive PDF Report** with cover page, revision log, sign-off block, and auto-written formal English conclusions.
 
 > 🌐 **Try Instantly in Your Browser (Free, No Install):**
-> [**Launch the Free Online DIN 743 Shaft Sizing & Fatigue Calculator ->**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/)
+> [**Launch the Free Online DIN 743 Shaft Sizing & Fatigue Calculator ->**](https://hyvoid.github.io/DIN-743-Shaft-automation/)
 >
 > 📥 **Get the Automated Excel Workbook (`.xlsx`) — Choose Free (`$0`) or Optional Pro (`$29`) on One Page:**
 > [**Download the DIN 743 Shaft Fatigue & Valve Stem Excel Toolkit on Theseus Workshop ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_hero&utm_campaign=din743_dual_choice)
@@ -89,7 +89,7 @@ Both Excel editions are hosted side by side on the **same storefront page**. Pic
 You do not need to write Excel formulas, maintain VBA macros, or memorize DIN notation to produce clean, auditable calculations:
 
 ### Step 1: Test a Quick Single-Shaft Case in the Browser
-Open the [**Free Online DIN 743 Shaft Calculator**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/) and enter your shaft diameter ($d$), critical geometry feature (fillet radius, groove, or keyway), and loads to see how geometry drives stress concentration.
+Open the [**Free Online DIN 743 Shaft Calculator**](https://hyvoid.github.io/DIN-743-Shaft-automation/) and enter your shaft diameter ($d$), critical geometry feature (fillet radius, groove, or keyway), and loads to see how geometry drives stress concentration.
 
 ### Step 2: Match Your Material Grade & Surface Finish
 Select your shaft or valve stem alloy and machining state. The engine automatically evaluates how **tensile strength ($R_m$)**, **yield strength ($R_{p0.2}$)**, and **surface roughness ($R_z$)** determine your true component endurance limit.
