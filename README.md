@@ -43,7 +43,7 @@ Both Excel editions (`Free Edition` and `Optional Pro Edition`) run locally in M
 Commercial offers and delivery routes are separate from the product editions above—choose whichever access method works best for your environment:
 
 - **Direct Storefront Download (Recommended):** Get instant `.xlsx` access to either the **Free Edition (`$0`)** or the **Optional Pro Edition (`$29`)** on the same [**Theseus Workshop Product Page**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_access&utm_campaign=din743_dual_choice), with notifications for future template updates.
-- **Alternative Free Copy via Google Sheets Link:** If storefront checkout is blocked by corporate firewall policies, leave your email address (e.g., `name [at] domain [dot] com`) and the repository name `DIN-743-Shaft-Calculations` in [**GitHub Discussions — Questions**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request a free Google Sheets download link (typically sent within 24 hours).
+- **Alternative Free Copy via Google Sheets Link:** If storefront checkout is blocked by corporate firewall policies, leave your email address (e.g., `name [at] domain [dot] com`) and the repository name `DIN-743-Shaft-automation` in [**GitHub Discussions — Questions**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to request a free Google Sheets download link (typically sent within 24 hours).
 
 > **Excel Desktop Compatibility Note:** If you receive the workbook via Google Sheets, download it as `.xlsx` (`File -> Download -> Microsoft Excel`) and run final calculations in **Microsoft Excel Desktop**. Viewing complex DIN 743 lookup and array formulas directly in cloud spreadsheet viewers may trigger `#NAME?` compatibility warnings.
 
@@ -310,7 +310,7 @@ This product is maintained and improved through practical engineering use and co
 
 - **Questions & workflow fit (or free Google Sheets link requests):** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest new shaft geometries, alloy rules, or report views](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the DIN-743-Shaft-Calculations issue form](https://github.com/HyVoid/DIN-743-Shaft-Calculations/issues/new?template=bug-report.yml)
+- **Report a bug or issue:** [Open the DIN-743-Shaft-automation issue form](https://github.com/HyVoid/DIN-743-Shaft-automation/issues/new?template=bug-report.yml)
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Share simplified geometry and synthetic load values only. Do not upload confidential customer drawings, proprietary CAD files, supplier QA reports, or unpublished product specifications. When reporting an issue, please include the smallest reproducible example (worksheet name, input cell, expected vs. actual result) and specify whether you are using the Browser Demo, Free Edition workbook, or Optional Pro Edition workbook. Public discussions do not constitute a formal stamped engineering design review._
