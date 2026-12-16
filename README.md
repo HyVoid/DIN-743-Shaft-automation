@@ -330,7 +330,7 @@ Theseus Workshop turns established engineering, commercial, and operational logi
 
 Related decision workbooks for adjacent industrial, equipment, and capital-project workflows:
 
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compare industrial energy sources for rotating equipment and plant operations by normalizing fuel cost, efficiency, capex, and lifecycle Total Cost of Ownership.
+- **[energy-Cost-Comparison](https://github.com/HyVoid/energy-Cost-Comparison)** — Compare industrial energy sources for rotating equipment and plant operations by normalizing fuel cost, efficiency, capex, and lifecycle Total Cost of Ownership.
 - **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Standardize capital-project and industrial tender estimating while turning completed estimates into reusable cost libraries.
 - **[construction-project-management](https://github.com/HyVoid/construction-project-management)** — Track project budgets, change orders, progress billing, and cash flow across engineering and capital delivery scopes.
 
